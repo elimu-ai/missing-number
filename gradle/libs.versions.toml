@@ -15,7 +15,6 @@ androidx-espresso-core = { group = "androidx.test.espresso", name = "espresso-co
 androidx-junit = { group = "androidx.test.ext", name = "junit", version.ref = "junitExt" }
 androidx-legacy-support-v4 = { group = "androidx.legacy", name = "legacy-support-v4", version.ref = "legacySupportV4" }
 elimu-content-provider = { group = "ai.elimu", name = "content-provider", version.ref = "elimuContentProvider" }
-elimu-model = { group = "ai.elimu", name = "model", version.ref = "elimuModel" }
 junit = { group = "junit", name = "junit", version.ref = "junit" }
 
 [plugins]
